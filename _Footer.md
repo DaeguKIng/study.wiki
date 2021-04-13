@@ -1,3 +1,3 @@
 20210413
 
-[[link]](https://github.com/DaeguKIng/study/Home)
+[[link]](https://github.com/DaeguKIng/study/wiki)
